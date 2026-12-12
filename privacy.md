@@ -1,17 +1,23 @@
 # Privacy Policy
 
-**StegBot** respects your privacy.
+**StegBot** respects your privacy. This policy explains how information is handled when you use the bot.
 
-**What the bot collects:**
-- Your server's ID and the movie count for that server (and the movie list, if the bot stores one).
-- Command usage needed to make the bot work.
+**Information we collect**
+We may collect limited information needed to operate the bot, such as server IDs, user IDs, and basic usage data related to commands. We do not intentionally collect sensitive personal information.
 
-**What the bot does not collect:** personal information, message contents, or direct messages.
+**How we use information**
+Information is used only to provide and improve the bot's functionality. We do not sell, rent, or share your information with third parties.
 
-**How data is used:** only to keep track of your server's movie count. Data is never sold or shared with third parties.
+**Data storage and security**
+We take reasonable steps to protect stored information, but no method of storage or transmission is completely secure.
 
-**Data removal:** Remove the bot from your server, or contact me to have your server's data deleted.
+**Data retention and removal**
+Data is kept only as long as needed to operate the bot. You can request deletion of your data at any time by contacting me, or by removing the bot from your server.
 
-**Contact:** YOUR_USERNAME on Discord or YOUR_EMAIL.
+**Changes to this policy**
+This policy may be updated from time to time. Continued use of the bot means you accept any changes.
+
+**Contact**
+Questions or deletion requests? Contact YOUR_USERNAME on Discord or YOUR_EMAIL.
 
 Last updated: December 11, 2026
